@@ -1,0 +1,96 @@
+@use "../../styles/variables" as *;
+
+.results {
+  background-color: $slate-900;
+  flex: 1;
+  padding: $p-3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0 1.5rem 1.5rem 0;
+
+  @media (max-width: 768px) {
+    border-radius: 0;
+    padding: $p-2;
+  }
+
+  &__empty {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $p-1;
+  }
+
+  &__illustration {
+    width: 12rem;
+    margin-bottom: $p-1;
+  }
+
+  &__empty-title {
+    color: $white;
+    font-size: 24px;
+    font-weight: $font-bold;
+  }
+
+  &__empty-text {
+    color: $slate-300;
+    line-height: 1.6;
+    max-width: 22rem;
+  }
+
+  &__completed {
+    width: 100%;
+  }
+
+  &__title {
+    color: $white;
+    font-size: 24px;
+    font-weight: $font-bold;
+    margin-bottom: $p-1;
+  }
+
+  &__description {
+    color: $slate-300;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: $p-2;
+  }
+
+  &__card {
+    background-color: hsla(202, 55%, 12%, 1);
+    border-radius: 0.75rem;
+    padding: $p-2;
+    border-top: 4px solid $lime;
+  }
+
+  &__label {
+    color: $slate-300;
+    font-size: 14px;
+    margin-bottom: $p-0-5;
+  }
+
+  &__monthly {
+    color: $lime;
+    font-size: 50px;
+    font-weight: $font-bold;
+    line-height: 1.1;
+    margin-bottom: $p-1-5;
+
+    @media (max-width: 768px) {
+      font-size: 40px;
+    }
+  }
+
+  &__divider {
+    border: none;
+    border-top: 1px solid $slate-700;
+    margin-bottom: $p-1-5;
+  }
+
+  &__total {
+    color: $white;
+    font-size: 24px;
+    font-weight: $font-bold;
+  }
+}

@@ -1,0 +1,40 @@
+$lime: hsl(61, 70%, 52%);
+$red: hsl(4, 69%, 50%);
+$white: hsl(0, 0%, 100%);
+$slate-100: hsl(202, 86%, 94%);
+$slate-300: hsl(203, 41%, 72%);
+$slate-500: hsl(200, 26%, 54%);
+$slate-700: hsl(200, 24%, 40%);
+$slate-900: hsl(202, 55%, 16%);
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url(../assets/fonts/PlusJakartaSans-VariableFont_wght.ttf);
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url(../assets/fonts/static/PlusJakartaSans-Medium.ttf);
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url(../assets/fonts/static/PlusJakartaSans-Bold.ttf);
+  font-weight: 700;
+}
+
+$font-primary: "Plus Jakarta Sans", sans-serif;
+$font-med: 500;
+$font-bold: 700;
+
+$p-0-5: 0.5rem;
+$p-1: 1rem;
+$p-1-5: 1.5rem;
+$p-2: 2rem;
+$p-2-5: 2.5rem;
+$p-3: 3rem;
+$p-3-5: 3.5rem;
+$p-4: 4rem;
+$p-4-5: 4.5rem;
+$p-5: 5rem;

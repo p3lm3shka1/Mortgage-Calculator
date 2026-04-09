@@ -1,0 +1,249 @@
+@use "../../styles/variables" as *;
+
+.app {
+  display: flex;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  max-width: 1000px;
+  width: 100%;
+  box-shadow: 0 10px 40px rgba($white, 0.05);
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    border-radius: 0;
+    max-width: 100%;
+  }
+}
+
+.calculator {
+  background-color: $white;
+  padding: $p-3;
+  flex: 1;
+  border-radius: 1.5rem 0 0 1.5rem;
+
+  @media (max-width: 768px) {
+    border-radius: 0;
+    padding: $p-2;
+  }
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: $p-2-5;
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: $p-0-5;
+    }
+  }
+
+  &__title {
+    font-size: 24px;
+    font-weight: $font-bold;
+    color: $slate-900;
+  }
+
+  &__clear {
+    background: none;
+    border: none;
+    color: $slate-700;
+    text-decoration: underline;
+    cursor: pointer;
+    font-weight: $font-med;
+
+    &:hover {
+      color: $slate-900;
+    }
+  }
+
+  &__field {
+    margin-bottom: $p-1-5;
+
+    &--half {
+      flex: 1;
+    }
+  }
+
+  &__label {
+    display: block;
+    font-size: 14px;
+    font-weight: $font-med;
+    color: $slate-700;
+    margin-bottom: $p-0-5;
+  }
+
+  &__row {
+    display: flex;
+    gap: $p-1-5;
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+      gap: 0;
+    }
+  }
+
+  &__input-wrapper {
+    display: flex;
+    align-items: stretch;
+    border: 1px solid $slate-300;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    transition: border-color 0.2s;
+    cursor: pointer;
+
+    &:hover {
+      border-color: $slate-900;
+    }
+
+    &--focused {
+      border-color: $lime;
+    }
+
+    &--error {
+      border-color: $red;
+
+      &:hover {
+        border-color: $red;
+      }
+    }
+  }
+
+  &__addon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 $p-1;
+    background-color: $slate-100;
+    color: $slate-700;
+    font-weight: $font-bold;
+    min-width: 48px;
+    transition:
+      background-color 0.2s,
+      color 0.2s;
+
+    &--focused {
+      background-color: $lime;
+      color: $slate-900;
+    }
+
+    &--error {
+      background-color: $red;
+      color: $white;
+    }
+  }
+
+  &__input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: $p-0-5 $p-1;
+    font-weight: $font-bold;
+    color: $slate-900;
+    background: transparent;
+    width: 100%;
+
+    &::-webkit-outer-spin-button,
+    &::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+  }
+
+  &__radio-option {
+    display: flex;
+    align-items: center;
+    gap: $p-1;
+    border: 1px solid $slate-300;
+    border-radius: 0.5rem;
+    padding: $p-0-5 $p-1;
+    margin-bottom: $p-0-5;
+    cursor: pointer;
+    transition:
+      border-color 0.2s,
+      background-color 0.2s;
+
+    &:hover {
+      border-color: $lime;
+    }
+
+    &--active {
+      border-color: $lime;
+      background-color: rgba($lime, 0.15);
+    }
+  }
+
+  &__radio {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid $slate-300;
+    border-radius: 50%;
+    cursor: pointer;
+    position: relative;
+    flex-shrink: 0;
+
+    &:checked {
+      border-color: $lime;
+
+      &::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 12px;
+        height: 12px;
+        background-color: $lime;
+        border-radius: 50%;
+      }
+    }
+  }
+
+  &__radio-label {
+    font-weight: $font-bold;
+    color: $slate-900;
+  }
+
+  &__error {
+    display: block;
+    color: $red;
+    font-size: 14px;
+    font-weight: $font-med;
+    margin-top: $p-0-5;
+  }
+
+  &__submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: $p-0-5;
+    width: 100%;
+    max-width: 320px;
+    padding: $p-1 $p-2;
+    margin-top: $p-2;
+    background-color: $lime;
+    border: none;
+    border-radius: 2rem;
+    font-size: 18px;
+    font-weight: $font-bold;
+    color: $slate-900;
+    cursor: pointer;
+    transition: background-color 0.2s;
+
+    &:hover {
+      background-color: rgba($lime, 0.7);
+    }
+
+    img {
+      width: 20px;
+      height: 20px;
+    }
+
+    @media (max-width: 768px) {
+      max-width: 100%;
+    }
+  }
+}

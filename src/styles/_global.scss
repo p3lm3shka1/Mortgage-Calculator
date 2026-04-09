@@ -1,0 +1,21 @@
+@use "./variables" as *;
+@use "./reset" as *;
+
+body {
+  font-family: $font-primary;
+  font-size: 1rem;
+  font-weight: $font-med;
+  background-color: $slate-100;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
